@@ -3,20 +3,24 @@ Joins and Set Operators
 1. Display all the EMPLOYEES and the DEPARTMENTS information implementing a left 
 outer join.
 
-SELECT * FROM EMP E LEFT OUTER JOIN DEPT D ON E.DEPTNO = D.DEPTNO;
+SELECT * FROM EMP E
+ LEFT OUTER JOIN DEPT D
+ ON E.DEPTNO = D.DEPTNO;
 
 2. Display the employee name and department name in which they are working 
 implementing a fullouter join
 
-SELECT E.ENAME,D.DNAME FROM EMP E FULL OUTER JOIN DEPT D ON E.DEPTNO = D.DEPTNO;
+SELECT E.ENAME,D.DNAME FROM EMP E
+ FULL OUTER JOIN DEPT D 
+ON E.DEPTNO = D.DEPTNO;
 
 
 3. Write a queryto display the employee name, salary and their manager’s name 
 for every employee. 
 
-SELECT E.ENAME AS EMPLOYEE_NAME,E.SAL,M.ENAME AS MANAGER_NAME FROM EMP E LEFT
-JOIN
-EMP M ON E.MGR = M.EMPNO;
+SELECT E.ENAME AS EMPLOYEE_NAME,E.SAL,M.ENAME AS MANAGER_NAME FROM EMP E
+ LEFTJOINEMP M 
+ON E.MGR = M.EMPNO;
 
 
 4. Write a queryto display the employee name, job, employee number, 
