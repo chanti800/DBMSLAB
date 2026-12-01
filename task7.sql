@@ -27,12 +27,14 @@ ON E.MGR = M.EMPNO;
 department name and location for each department, even if there are no 
 employees
 
-SELECT E.ENAME,E.JOB,E.EMPNO,D.DNAME,D.LOC FROM DEPT D LEFT JOIN EMP E
+SELECT E.ENAME,E.JOB,E.EMPNO,D.DNAME,D.LOC FROM DEPT D 
+LEFT JOIN EMP E
 ON D.DEPTNO = E.DEPTNO;
 
 5. Display the details of employees those who draw the same salary. 
 
-SELECT E1.* FROM EMP E1 JOIN EMP E2 ON E1.SAL = E2.SAL AND E1.EMPNO <> E2.EMPNO
+SELECT E1.* FROM EMP E1
+ JOIN EMP E2 ON E1.SAL = E2.SAL AND E1.EMPNO <> E2.EMPNO
 ORDER BY E1.SAL;
 
 6. Display the names of employees who did not change their job at least once. 
