@@ -18,7 +18,9 @@ ON E.DEPTNO = D.DEPTNO;
 3. Write a queryto display the employee name, salary and their manager’s name 
 for every employee. 
 
-SELECT E.ENAME AS EMPLOYEE_NAME,E.SAL,M.ENAME AS MANAGER_NAME FROM EMP E
+SELECT E.ENAME AS EMPLOYEE_NAME,
+E.SAL,M.ENAME AS MANAGER_NAME
+ FROM EMP E
  LEFTJOINEMP M 
 ON E.MGR = M.EMPNO;
 
