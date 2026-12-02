@@ -32,8 +32,9 @@ FROM EMP
 
 6.Display maximum salaries of all the departments having maximum salary >2000
 
-SELECT DEPTNO, MAX(SAL) AS MAX_SALARY FROM EMP GROUP BY 
-DEPTNO HAVING MAX(SAL) > 2000;
+SELECT DEPTNO, MAX(SAL) AS MAX_SALARY FROM EMP 
+GROUP BY DEPTNO
+HAVING MAX(SAL) > 2000;
 
 7.Display job wise sum, average, maximum, minimum salaries in department 10 having average 
 salary greater than 1000. Sort the result with the sum of salary in descending order.
